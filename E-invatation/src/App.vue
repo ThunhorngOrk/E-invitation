@@ -14,6 +14,7 @@ const ROUTES = {
   '#/edit': 'edit',
   '#/register': 'register',
   '#/login': 'login',
+  '#/templates': 'styles',
   '#/styles': 'styles',
   '#/preview': 'preview',
 }

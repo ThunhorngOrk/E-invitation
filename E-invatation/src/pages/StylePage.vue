@@ -1,16 +1,31 @@
 <script setup>
 import { computed, ref } from 'vue'
-import { themes } from '../data/themes'
+import { styleCategories, themes } from '../data/themes'
 import { activeThemeId, applyTheme } from '../stores/theme'
 import { currentUser } from '../stores/auth'
 import { invitation } from '../stores/invitation'
 import { pickLocalized, t } from '../i18n'
 
 const selected = ref(activeThemeId.value || 'classic')
+const category = ref('all')
+
+const visibleThemes = computed(() =>
+  themes.filter(
+    (theme) => category.value === 'all' || theme.categories?.includes(category.value),
+  ),
+)
 
 const selectedTheme = computed(
-  () => themes.find((theme) => theme.id === selected.value) || themes[0],
+  () => visibleThemes.value.find((theme) => theme.id === selected.value) || visibleThemes.value[0],
 )
+
+function setCategory(id) {
+  category.value = id
+  if (!visibleThemes.value.some((theme) => theme.id === selected.value)) {
+    selected.value = visibleThemes.value[0]?.id
+    applyTheme(selected.value)
+  }
+}
 
 function select(id) {
   selected.value = id
@@ -38,9 +53,23 @@ function continueToEditor() {
     </header>
 
     <main class="container body">
+      <div class="category-bar">
+        <span class="category-label">{{ t('styles.categoryLabel') }}</span>
+        <button
+          v-for="item in styleCategories"
+          :key="item.id"
+          type="button"
+          class="category-chip"
+          :class="{ active: category === item.id }"
+          @click="setCategory(item.id)"
+        >
+          {{ t(`styles.categories.${item.id}`) }}
+        </button>
+      </div>
+
       <div class="theme-grid">
         <button
-          v-for="theme in themes"
+          v-for="theme in visibleThemes"
           :key="theme.id"
           type="button"
           class="theme-card"
@@ -167,6 +196,47 @@ function continueToEditor() {
 
 .body {
   margin-top: clamp(1.6rem, 4vw, 2.6rem);
+}
+
+.category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+}
+
+.category-label {
+  margin-right: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.category-chip {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--gold-500) 38%, transparent);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.category-chip:hover {
+  border-color: var(--gold-500);
+  color: var(--gold-600);
+}
+
+.category-chip.active {
+  border-color: var(--gold-500);
+  background: var(--gold-500);
+  color: var(--maroon-900);
 }
 
 .theme-grid {

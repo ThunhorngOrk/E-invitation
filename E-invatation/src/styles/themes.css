@@ -118,6 +118,266 @@
   --frame: rgba(217, 168, 143, 0.45);
 }
 
+[data-theme='ivory'] {
+  --maroon-900: #2f2a24;
+  --maroon-800: #4a4238;
+  --maroon-700: #6b5f50;
+  --maroon-600: #8b7c68;
+  --rose: #c2a06a;
+  --gold-600: #9b7d4d;
+  --gold-500: #c2a06a;
+  --gold-400: #d8bc89;
+  --gold-300: #eee0c0;
+  --gold-200: #f7eedb;
+  --ivory: #f3efe7;
+  --ivory-2: #ebe5d9;
+  --blush: #e6dcc9;
+  --ink: #3b342b;
+  --muted: #7d7162;
+  --shadow: 0 34px 70px -38px rgba(47, 42, 36, 0.45);
+  --frame: rgba(194, 160, 106, 0.45);
+}
+
+[data-theme='saffron'] {
+  --maroon-900: #5c2f0d;
+  --maroon-800: #8c4b12;
+  --maroon-700: #b46b1f;
+  --maroon-600: #cf8730;
+  --rose: #e0a94f;
+  --gold-600: #a36f24;
+  --gold-500: #d4973e;
+  --gold-400: #e6b45f;
+  --gold-300: #f3d9a2;
+  --gold-200: #fbeac8;
+  --ivory: #fff4e4;
+  --ivory-2: #f8e9d2;
+  --blush: #fae0c2;
+  --ink: #4a2f16;
+  --muted: #966a3d;
+  --shadow: 0 34px 70px -38px rgba(92, 47, 13, 0.4);
+  --frame: rgba(212, 151, 62, 0.45);
+}
+
+[data-theme='sand'] {
+  --maroon-900: #5a3f28;
+  --maroon-800: #7d5b3a;
+  --maroon-700: #a67c52;
+  --maroon-600: #c09668;
+  --rose: #d8b98c;
+  --gold-600: #a07d4e;
+  --gold-500: #c9a875;
+  --gold-400: #dcc196;
+  --gold-300: #efe0c4;
+  --gold-200: #f8efe0;
+  --ivory: #f7f1e7;
+  --ivory-2: #efe6d6;
+  --blush: #eadbc4;
+  --ink: #473726;
+  --muted: #8a7357;
+  --shadow: 0 34px 70px -38px rgba(90, 63, 40, 0.4);
+  --frame: rgba(201, 168, 117, 0.45);
+}
+
+[data-theme='teal'] {
+  --maroon-900: #0b3a3a;
+  --maroon-800: #125252;
+  --maroon-700: #176b6b;
+  --maroon-600: #2a8b88;
+  --rose: #9bc7bd;
+  --gold-600: #8d732e;
+  --gold-500: #bb9a45;
+  --gold-400: #d4b56d;
+  --gold-300: #e8d8a9;
+  --gold-200: #f3ebd1;
+  --ivory: #eef7f4;
+  --ivory-2: #e2f0eb;
+  --blush: #d4e8e1;
+  --ink: #1f3c39;
+  --muted: #5c8079;
+  --shadow: 0 34px 70px -38px rgba(11, 58, 58, 0.45);
+  --frame: rgba(187, 154, 69, 0.45);
+}
+
+[data-theme='plum'] {
+  --maroon-900: #331328;
+  --maroon-800: #4a1e3a;
+  --maroon-700: #5b2447;
+  --maroon-600: #78345f;
+  --rose: #c98da9;
+  --gold-600: #a87a4c;
+  --gold-500: #c89a72;
+  --gold-400: #dcb890;
+  --gold-300: #eed6bd;
+  --gold-200: #f8eade;
+  --ivory: #f7eef3;
+  --ivory-2: #f0e3ea;
+  --blush: #ecd5df;
+  --ink: #3c2635;
+  --muted: #80677a;
+  --shadow: 0 34px 70px -38px rgba(51, 19, 40, 0.45);
+  --frame: rgba(200, 154, 114, 0.45);
+}
+
+[data-theme='copper'] {
+  --maroon-900: #4a1f13;
+  --maroon-800: #6e301d;
+  --maroon-700: #8c3f29;
+  --maroon-600: #ab5a3a;
+  --rose: #d99a5b;
+  --gold-600: #a96e34;
+  --gold-500: #d29552;
+  --gold-400: #e4b57b;
+  --gold-300: #f2d9b3;
+  --gold-200: #fbedda;
+  --ivory: #fbf1e7;
+  --ivory-2: #f6e5d5;
+  --blush: #f2d9c4;
+  --ink: #45291c;
+  --muted: #8d634a;
+  --shadow: 0 34px 70px -38px rgba(74, 31, 19, 0.45);
+  --frame: rgba(210, 149, 82, 0.45);
+}
+
+[data-theme='sage'] {
+  --maroon-900: #263326;
+  --maroon-800: #3e513a;
+  --maroon-700: #5f7358;
+  --maroon-600: #7d9272;
+  --rose: #b7c3a8;
+  --gold-600: #8d804e;
+  --gold-500: #bcae78;
+  --gold-400: #d1c699;
+  --gold-300: #e6e0c3;
+  --gold-200: #f2efdc;
+  --ivory: #f6f7f0;
+  --ivory-2: #ecf0e5;
+  --blush: #e4ead8;
+  --ink: #2f3a2c;
+  --muted: #6e7b64;
+  --shadow: 0 34px 70px -38px rgba(38, 51, 38, 0.4);
+  --frame: rgba(188, 174, 120, 0.45);
+}
+
+[data-theme='ink'] {
+  --maroon-900: #0d121d;
+  --maroon-800: #151c2b;
+  --maroon-700: #1b2130;
+  --maroon-600: #2b364b;
+  --rose: #9fb3c8;
+  --gold-600: #7b7f8c;
+  --gold-500: #a7adb9;
+  --gold-400: #c3c9d2;
+  --gold-300: #dfe4ea;
+  --gold-200: #f2f5f8;
+  --ivory: #f5f7fb;
+  --ivory-2: #e9eef5;
+  --blush: #e1e7f0;
+  --ink: #212936;
+  --muted: #687487;
+  --shadow: 0 34px 70px -38px rgba(13, 18, 29, 0.55);
+  --frame: rgba(167, 173, 185, 0.45);
+}
+
+[data-theme='coral'] {
+  --maroon-900: #4f1f1e;
+  --maroon-800: #77352f;
+  --maroon-700: #a84b47;
+  --maroon-600: #d47770;
+  --rose: #e8b58f;
+  --gold-600: #a87849;
+  --gold-500: #d29c66;
+  --gold-400: #e5bc8e;
+  --gold-300: #f3dbbd;
+  --gold-200: #fbede0;
+  --ivory: #fff2ec;
+  --ivory-2: #f9e4db;
+  --blush: #f7d8cf;
+  --ink: #4c2b27;
+  --muted: #976a62;
+  --shadow: 0 34px 70px -38px rgba(79, 31, 30, 0.4);
+  --frame: rgba(210, 156, 102, 0.45);
+}
+
+[data-theme='pearl'] {
+  --maroon-900: #3c4149;
+  --maroon-800: #545b66;
+  --maroon-700: #6b7380;
+  --maroon-600: #8b929c;
+  --rose: #c9c3b6;
+  --gold-600: #8d8779;
+  --gold-500: #b6b0a3;
+  --gold-400: #cfc9bd;
+  --gold-300: #e6e2da;
+  --gold-200: #f4f2ed;
+  --ivory: #f7f7f4;
+  --ivory-2: #eeefeb;
+  --blush: #e6e7e1;
+  --ink: #373b41;
+  --muted: #7c828b;
+  --shadow: 0 34px 70px -38px rgba(60, 65, 73, 0.4);
+  --frame: rgba(182, 176, 163, 0.45);
+}
+
+[data-theme='marigold'] {
+  --maroon-900: #5c2f0b;
+  --maroon-800: #8a4a10;
+  --maroon-700: #b66a17;
+  --maroon-600: #d2882c;
+  --rose: #e6b45c;
+  --gold-600: #a86f20;
+  --gold-500: #d59a3d;
+  --gold-400: #e8bb67;
+  --gold-300: #f4dca8;
+  --gold-200: #fbedcf;
+  --ivory: #fff5e6;
+  --ivory-2: #f9e9d0;
+  --blush: #fae3c2;
+  --ink: #4a2f12;
+  --muted: #966f3f;
+  --shadow: 0 34px 70px -38px rgba(92, 47, 11, 0.4);
+  --frame: rgba(213, 154, 61, 0.45);
+}
+
+[data-theme='confetti'] {
+  --maroon-900: #4b1846;
+  --maroon-800: #73276a;
+  --maroon-700: #a23f92;
+  --maroon-600: #c765b5;
+  --rose: #f0a8c8;
+  --gold-600: #8a6bb5;
+  --gold-500: #b79bd9;
+  --gold-400: #d6c1ea;
+  --gold-300: #ebe0f5;
+  --gold-200: #f7f2fb;
+  --ivory: #fff2fb;
+  --ivory-2: #fae7f4;
+  --blush: #f8d9ec;
+  --ink: #432243;
+  --muted: #8d6490;
+  --shadow: 0 34px 70px -38px rgba(75, 24, 70, 0.4);
+  --frame: rgba(183, 155, 217, 0.45);
+}
+
+[data-theme='velvet'] {
+  --maroon-900: #3a0d1e;
+  --maroon-800: #5c1630;
+  --maroon-700: #7d2142;
+  --maroon-600: #a23759;
+  --rose: #cf839c;
+  --gold-600: #a0783a;
+  --gold-500: #cba15c;
+  --gold-400: #e0bd82;
+  --gold-300: #f0dcb6;
+  --gold-200: #f9efda;
+  --ivory: #fdf1f3;
+  --ivory-2: #f9e3e8;
+  --blush: #f4d4de;
+  --ink: #421a2a;
+  --muted: #8a5b6c;
+  --shadow: 0 34px 70px -38px rgba(58, 13, 30, 0.5);
+  --frame: rgba(203, 161, 92, 0.45);
+}
+
 :root,
 [data-theme] {
   --page-bg-image:

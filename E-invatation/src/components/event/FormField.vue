@@ -64,24 +64,27 @@ defineOptions({ inheritAttrs: false })
 <style scoped>
 .field {
   display: grid;
-  gap: 0.35rem;
+  gap: 0.4rem;
 }
 
 .label {
   display: grid;
-  gap: 0.35rem;
+  gap: 0.5rem;
 }
 
 .label-text {
-  font-size: 0.8rem;
+  font-family: var(--mk-font-body);
+  font-size: 11px;
   font-weight: 600;
-  color: var(--maroon-800);
+  letter-spacing: 0.09em;
   line-height: 1.5;
+  color: var(--mk-ink-soft);
+  text-transform: uppercase;
 }
 
 .req {
   margin-left: 0.15rem;
-  color: var(--maroon-700);
+  color: var(--mk-danger);
   font-weight: 700;
 }
 
@@ -95,7 +98,7 @@ defineOptions({ inheritAttrs: false })
   position: absolute;
   left: 0.85rem;
   z-index: 1;
-  color: var(--muted);
+  color: var(--mk-ink-softer);
   pointer-events: none;
 }
 
@@ -106,20 +109,20 @@ defineOptions({ inheritAttrs: false })
 .trailing-icon {
   position: absolute;
   right: 0.85rem;
-  color: var(--muted);
+  color: var(--mk-ink-softer);
   pointer-events: none;
 }
 
 .input {
   width: 100%;
-  padding: 0.8rem 0.9rem;
-  border: 1.5px solid color-mix(in srgb, var(--gold-500) 30%, #fff);
-  border-radius: 14px;
+  padding: 0 1rem;
+  border: 1px solid var(--mk-hair);
+  border-radius: 8px;
   background: #fff;
-  font-family: inherit;
-  font-size: 0.88rem;
-  line-height: 1.6;
-  color: var(--ink);
+  font-family: var(--mk-font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--mk-ink);
   transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
   appearance: none;
 }
@@ -139,6 +142,8 @@ defineOptions({ inheritAttrs: false })
 }
 
 .control-textarea .input {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
   padding-left: 2.6rem;
   resize: vertical;
   min-height: 88px;
@@ -149,22 +154,22 @@ defineOptions({ inheritAttrs: false })
 }
 
 .input::placeholder {
-  color: color-mix(in srgb, var(--muted) 55%, #fff);
+  color: color-mix(in srgb, var(--mk-ink-softer) 70%, transparent);
 }
 
 .input:focus {
   outline: none;
-  border-color: var(--maroon-700);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--maroon-700) 12%, transparent);
+  border-color: var(--mk-wine);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--mk-wine) 16%, transparent);
 }
 
 .has-error .input {
-  border-color: #e04a4a;
+  border-color: var(--mk-danger);
   background: #fff8f8;
 }
 
 .has-error .input:focus {
-  box-shadow: 0 0 0 4px rgba(224, 74, 74, 0.12);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--mk-danger) 14%, transparent);
 }
 
 .input::-webkit-calendar-picker-indicator {
@@ -173,16 +178,17 @@ defineOptions({ inheritAttrs: false })
 }
 
 .message {
+  font-family: var(--mk-font-body);
   font-size: 0.72rem;
   line-height: 1.6;
 }
 
 .message.error {
-  color: #c62828;
+  color: var(--mk-danger);
   font-weight: 500;
 }
 
 .message.hint {
-  color: var(--muted);
+  color: var(--mk-ink-softer);
 }
 </style>
